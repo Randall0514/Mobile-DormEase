@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FILE PATH: app/src/main/res/values/colors.xml -->
+<resources>
+    <color name="primary_blue">#96B6E5</color>
+    <color name="dark_blue">#6A9BD8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="text_gray">#666666</color>
+    <color name="password_requirement_met">#4CAF50</color>
+    <color name="password_requirement_unmet">#7A8FA6</color>
+    <color name="dialog_button_positive">#4A90D9</color>
+    <color name="dialog_button_negative">#7A8FA6</color>
+
+    <!-- Notification colors -->
+    <color name="unread_bg">#EEF4FD</color>
+    <color name="badge_approved_text">#1E9650</color>
+    <color name="badge_pending_text">#C88000</color>
+    <color name="badge_rejected_text">#D93025</color>
+    <color name="badge_info_text">#3578C5</color>
+
+    <!-- Tenant Dashboard colors -->
+    <color name="payment_paid">#2ECC71</color>
+    <color name="due_date_orange">#FF6B35</color>
+    <color name="text_secondary">#888888</color>
+</resources>
